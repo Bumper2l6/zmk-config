@@ -1,0 +1,1039 @@
+/*
+ * DIAGNOSTIC : chaque touche tape 3 chiffres + espace.
+ *   1er chiffre  = ligne (0 à 7)
+ *   2 suivants   = colonne (00 à 17)
+ * Exemple : « 312 » = ligne 3, colonne 12.
+ * Les chiffres viennent du pavé numérique : ils s'affichent quelle que soit la langue du clavier.
+ */
+
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+
+/ {
+    macros {
+        m0_00: m0_00 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N0 &kp SPACE>;
+        };
+        m0_01: m0_01 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N1 &kp SPACE>;
+        };
+        m0_02: m0_02 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N2 &kp SPACE>;
+        };
+        m0_03: m0_03 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N3 &kp SPACE>;
+        };
+        m0_04: m0_04 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N4 &kp SPACE>;
+        };
+        m0_05: m0_05 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N5 &kp SPACE>;
+        };
+        m0_06: m0_06 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N6 &kp SPACE>;
+        };
+        m0_07: m0_07 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N7 &kp SPACE>;
+        };
+        m0_08: m0_08 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N8 &kp SPACE>;
+        };
+        m0_09: m0_09 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N0 &kp KP_N9 &kp SPACE>;
+        };
+        m0_10: m0_10 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N1 &kp KP_N0 &kp SPACE>;
+        };
+        m0_11: m0_11 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N1 &kp KP_N1 &kp SPACE>;
+        };
+        m0_12: m0_12 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N1 &kp KP_N2 &kp SPACE>;
+        };
+        m0_13: m0_13 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N1 &kp KP_N3 &kp SPACE>;
+        };
+        m0_14: m0_14 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N1 &kp KP_N4 &kp SPACE>;
+        };
+        m0_15: m0_15 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N1 &kp KP_N5 &kp SPACE>;
+        };
+        m0_16: m0_16 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N1 &kp KP_N6 &kp SPACE>;
+        };
+        m0_17: m0_17 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N0 &kp KP_N1 &kp KP_N7 &kp SPACE>;
+        };
+        m1_00: m1_00 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N0 &kp KP_N0 &kp SPACE>;
+        };
+        m1_01: m1_01 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N0 &kp KP_N1 &kp SPACE>;
+        };
+        m1_02: m1_02 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N0 &kp KP_N2 &kp SPACE>;
+        };
+        m1_03: m1_03 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N0 &kp KP_N3 &kp SPACE>;
+        };
+        m1_04: m1_04 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N0 &kp KP_N4 &kp SPACE>;
+        };
+        m1_05: m1_05 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N0 &kp KP_N5 &kp SPACE>;
+        };
+        m1_06: m1_06 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N0 &kp KP_N6 &kp SPACE>;
+        };
+        m1_07: m1_07 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N0 &kp KP_N7 &kp SPACE>;
+        };
+        m1_08: m1_08 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N0 &kp KP_N8 &kp SPACE>;
+        };
+        m1_09: m1_09 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N0 &kp KP_N9 &kp SPACE>;
+        };
+        m1_10: m1_10 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N1 &kp KP_N0 &kp SPACE>;
+        };
+        m1_11: m1_11 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N1 &kp KP_N1 &kp SPACE>;
+        };
+        m1_12: m1_12 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N1 &kp KP_N2 &kp SPACE>;
+        };
+        m1_13: m1_13 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N1 &kp KP_N3 &kp SPACE>;
+        };
+        m1_14: m1_14 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N1 &kp KP_N4 &kp SPACE>;
+        };
+        m1_15: m1_15 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N1 &kp KP_N5 &kp SPACE>;
+        };
+        m1_16: m1_16 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N1 &kp KP_N6 &kp SPACE>;
+        };
+        m1_17: m1_17 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N1 &kp KP_N1 &kp KP_N7 &kp SPACE>;
+        };
+        m2_00: m2_00 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N0 &kp KP_N0 &kp SPACE>;
+        };
+        m2_01: m2_01 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N0 &kp KP_N1 &kp SPACE>;
+        };
+        m2_02: m2_02 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N0 &kp KP_N2 &kp SPACE>;
+        };
+        m2_03: m2_03 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N0 &kp KP_N3 &kp SPACE>;
+        };
+        m2_04: m2_04 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N0 &kp KP_N4 &kp SPACE>;
+        };
+        m2_05: m2_05 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N0 &kp KP_N5 &kp SPACE>;
+        };
+        m2_06: m2_06 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N0 &kp KP_N6 &kp SPACE>;
+        };
+        m2_07: m2_07 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N0 &kp KP_N7 &kp SPACE>;
+        };
+        m2_08: m2_08 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N0 &kp KP_N8 &kp SPACE>;
+        };
+        m2_09: m2_09 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N0 &kp KP_N9 &kp SPACE>;
+        };
+        m2_10: m2_10 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N1 &kp KP_N0 &kp SPACE>;
+        };
+        m2_11: m2_11 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N1 &kp KP_N1 &kp SPACE>;
+        };
+        m2_12: m2_12 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N1 &kp KP_N2 &kp SPACE>;
+        };
+        m2_13: m2_13 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N1 &kp KP_N3 &kp SPACE>;
+        };
+        m2_14: m2_14 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N1 &kp KP_N4 &kp SPACE>;
+        };
+        m2_15: m2_15 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N1 &kp KP_N5 &kp SPACE>;
+        };
+        m2_16: m2_16 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N1 &kp KP_N6 &kp SPACE>;
+        };
+        m2_17: m2_17 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N2 &kp KP_N1 &kp KP_N7 &kp SPACE>;
+        };
+        m3_00: m3_00 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N0 &kp KP_N0 &kp SPACE>;
+        };
+        m3_01: m3_01 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N0 &kp KP_N1 &kp SPACE>;
+        };
+        m3_02: m3_02 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N0 &kp KP_N2 &kp SPACE>;
+        };
+        m3_03: m3_03 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N0 &kp KP_N3 &kp SPACE>;
+        };
+        m3_04: m3_04 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N0 &kp KP_N4 &kp SPACE>;
+        };
+        m3_05: m3_05 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N0 &kp KP_N5 &kp SPACE>;
+        };
+        m3_06: m3_06 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N0 &kp KP_N6 &kp SPACE>;
+        };
+        m3_07: m3_07 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N0 &kp KP_N7 &kp SPACE>;
+        };
+        m3_08: m3_08 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N0 &kp KP_N8 &kp SPACE>;
+        };
+        m3_09: m3_09 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N0 &kp KP_N9 &kp SPACE>;
+        };
+        m3_10: m3_10 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N1 &kp KP_N0 &kp SPACE>;
+        };
+        m3_11: m3_11 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N1 &kp KP_N1 &kp SPACE>;
+        };
+        m3_12: m3_12 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N1 &kp KP_N2 &kp SPACE>;
+        };
+        m3_13: m3_13 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N1 &kp KP_N3 &kp SPACE>;
+        };
+        m3_14: m3_14 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N1 &kp KP_N4 &kp SPACE>;
+        };
+        m3_15: m3_15 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N1 &kp KP_N5 &kp SPACE>;
+        };
+        m3_16: m3_16 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N1 &kp KP_N6 &kp SPACE>;
+        };
+        m3_17: m3_17 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N3 &kp KP_N1 &kp KP_N7 &kp SPACE>;
+        };
+        m4_00: m4_00 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N0 &kp KP_N0 &kp SPACE>;
+        };
+        m4_01: m4_01 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N0 &kp KP_N1 &kp SPACE>;
+        };
+        m4_02: m4_02 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N0 &kp KP_N2 &kp SPACE>;
+        };
+        m4_03: m4_03 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N0 &kp KP_N3 &kp SPACE>;
+        };
+        m4_04: m4_04 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N0 &kp KP_N4 &kp SPACE>;
+        };
+        m4_05: m4_05 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N0 &kp KP_N5 &kp SPACE>;
+        };
+        m4_06: m4_06 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N0 &kp KP_N6 &kp SPACE>;
+        };
+        m4_07: m4_07 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N0 &kp KP_N7 &kp SPACE>;
+        };
+        m4_08: m4_08 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N0 &kp KP_N8 &kp SPACE>;
+        };
+        m4_09: m4_09 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N0 &kp KP_N9 &kp SPACE>;
+        };
+        m4_10: m4_10 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N1 &kp KP_N0 &kp SPACE>;
+        };
+        m4_11: m4_11 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N1 &kp KP_N1 &kp SPACE>;
+        };
+        m4_12: m4_12 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N1 &kp KP_N2 &kp SPACE>;
+        };
+        m4_13: m4_13 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N1 &kp KP_N3 &kp SPACE>;
+        };
+        m4_14: m4_14 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N1 &kp KP_N4 &kp SPACE>;
+        };
+        m4_15: m4_15 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N1 &kp KP_N5 &kp SPACE>;
+        };
+        m4_16: m4_16 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N1 &kp KP_N6 &kp SPACE>;
+        };
+        m4_17: m4_17 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N4 &kp KP_N1 &kp KP_N7 &kp SPACE>;
+        };
+        m5_00: m5_00 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N0 &kp KP_N0 &kp SPACE>;
+        };
+        m5_01: m5_01 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N0 &kp KP_N1 &kp SPACE>;
+        };
+        m5_02: m5_02 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N0 &kp KP_N2 &kp SPACE>;
+        };
+        m5_03: m5_03 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N0 &kp KP_N3 &kp SPACE>;
+        };
+        m5_04: m5_04 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N0 &kp KP_N4 &kp SPACE>;
+        };
+        m5_05: m5_05 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N0 &kp KP_N5 &kp SPACE>;
+        };
+        m5_06: m5_06 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N0 &kp KP_N6 &kp SPACE>;
+        };
+        m5_07: m5_07 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N0 &kp KP_N7 &kp SPACE>;
+        };
+        m5_08: m5_08 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N0 &kp KP_N8 &kp SPACE>;
+        };
+        m5_09: m5_09 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N0 &kp KP_N9 &kp SPACE>;
+        };
+        m5_10: m5_10 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N1 &kp KP_N0 &kp SPACE>;
+        };
+        m5_11: m5_11 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N1 &kp KP_N1 &kp SPACE>;
+        };
+        m5_12: m5_12 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N1 &kp KP_N2 &kp SPACE>;
+        };
+        m5_13: m5_13 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N1 &kp KP_N3 &kp SPACE>;
+        };
+        m5_14: m5_14 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N1 &kp KP_N4 &kp SPACE>;
+        };
+        m5_15: m5_15 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N1 &kp KP_N5 &kp SPACE>;
+        };
+        m5_16: m5_16 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N1 &kp KP_N6 &kp SPACE>;
+        };
+        m5_17: m5_17 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N5 &kp KP_N1 &kp KP_N7 &kp SPACE>;
+        };
+        m6_00: m6_00 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N0 &kp KP_N0 &kp SPACE>;
+        };
+        m6_01: m6_01 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N0 &kp KP_N1 &kp SPACE>;
+        };
+        m6_02: m6_02 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N0 &kp KP_N2 &kp SPACE>;
+        };
+        m6_03: m6_03 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N0 &kp KP_N3 &kp SPACE>;
+        };
+        m6_04: m6_04 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N0 &kp KP_N4 &kp SPACE>;
+        };
+        m6_05: m6_05 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N0 &kp KP_N5 &kp SPACE>;
+        };
+        m6_06: m6_06 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N0 &kp KP_N6 &kp SPACE>;
+        };
+        m6_07: m6_07 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N0 &kp KP_N7 &kp SPACE>;
+        };
+        m6_08: m6_08 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N0 &kp KP_N8 &kp SPACE>;
+        };
+        m6_09: m6_09 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N0 &kp KP_N9 &kp SPACE>;
+        };
+        m6_10: m6_10 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N1 &kp KP_N0 &kp SPACE>;
+        };
+        m6_11: m6_11 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N1 &kp KP_N1 &kp SPACE>;
+        };
+        m6_12: m6_12 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N1 &kp KP_N2 &kp SPACE>;
+        };
+        m6_13: m6_13 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N1 &kp KP_N3 &kp SPACE>;
+        };
+        m6_14: m6_14 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N1 &kp KP_N4 &kp SPACE>;
+        };
+        m6_15: m6_15 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N1 &kp KP_N5 &kp SPACE>;
+        };
+        m6_16: m6_16 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N1 &kp KP_N6 &kp SPACE>;
+        };
+        m6_17: m6_17 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N6 &kp KP_N1 &kp KP_N7 &kp SPACE>;
+        };
+        m7_00: m7_00 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N0 &kp KP_N0 &kp SPACE>;
+        };
+        m7_01: m7_01 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N0 &kp KP_N1 &kp SPACE>;
+        };
+        m7_02: m7_02 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N0 &kp KP_N2 &kp SPACE>;
+        };
+        m7_03: m7_03 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N0 &kp KP_N3 &kp SPACE>;
+        };
+        m7_04: m7_04 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N0 &kp KP_N4 &kp SPACE>;
+        };
+        m7_05: m7_05 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N0 &kp KP_N5 &kp SPACE>;
+        };
+        m7_06: m7_06 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N0 &kp KP_N6 &kp SPACE>;
+        };
+        m7_07: m7_07 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N0 &kp KP_N7 &kp SPACE>;
+        };
+        m7_08: m7_08 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N0 &kp KP_N8 &kp SPACE>;
+        };
+        m7_09: m7_09 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N0 &kp KP_N9 &kp SPACE>;
+        };
+        m7_10: m7_10 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N1 &kp KP_N0 &kp SPACE>;
+        };
+        m7_11: m7_11 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N1 &kp KP_N1 &kp SPACE>;
+        };
+        m7_12: m7_12 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N1 &kp KP_N2 &kp SPACE>;
+        };
+        m7_13: m7_13 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N1 &kp KP_N3 &kp SPACE>;
+        };
+        m7_14: m7_14 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N1 &kp KP_N4 &kp SPACE>;
+        };
+        m7_15: m7_15 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N1 &kp KP_N5 &kp SPACE>;
+        };
+        m7_16: m7_16 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N1 &kp KP_N6 &kp SPACE>;
+        };
+        m7_17: m7_17 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&macro_tap &kp KP_N7 &kp KP_N1 &kp KP_N7 &kp SPACE>;
+        };
+    };
+
+    keymap {
+        compatible = "zmk,keymap";
+        diag {
+            bindings = <
+                &m0_00 &m0_01 &m0_02 &m0_03 &m0_04 &m0_05 &m0_06 &m0_07 &m0_08 &m0_09 &m0_10 &m0_11 &m0_12 &m0_13 &m0_14 &m0_15 &m0_16 &m0_17
+                &m1_00 &m1_01 &m1_02 &m1_03 &m1_04 &m1_05 &m1_06 &m1_07 &m1_08 &m1_09 &m1_10 &m1_11 &m1_12 &m1_13 &m1_14 &m1_15 &m1_16 &m1_17
+                &m2_00 &m2_01 &m2_02 &m2_03 &m2_04 &m2_05 &m2_06 &m2_07 &m2_08 &m2_09 &m2_10 &m2_11 &m2_12 &m2_13 &m2_14 &m2_15 &m2_16 &m2_17
+                &m3_00 &m3_01 &m3_02 &m3_03 &m3_04 &m3_05 &m3_06 &m3_07 &m3_08 &m3_09 &m3_10 &m3_11 &m3_12 &m3_13 &m3_14 &m3_15 &m3_16 &m3_17
+                &m4_00 &m4_01 &m4_02 &m4_03 &m4_04 &m4_05 &m4_06 &m4_07 &m4_08 &m4_09 &m4_10 &m4_11 &m4_12 &m4_13 &m4_14 &m4_15 &m4_16 &m4_17
+                &m5_00 &m5_01 &m5_02 &m5_03 &m5_04 &m5_05 &m5_06 &m5_07 &m5_08 &m5_09 &m5_10 &m5_11 &m5_12 &m5_13 &m5_14 &m5_15 &m5_16 &m5_17
+                &m6_00 &m6_01 &m6_02 &m6_03 &m6_04 &m6_05 &m6_06 &m6_07 &m6_08 &m6_09 &m6_10 &m6_11 &m6_12 &m6_13 &m6_14 &m6_15 &m6_16 &m6_17
+                &m7_00 &m7_01 &m7_02 &m7_03 &m7_04 &m7_05 &m7_06 &m7_07 &m7_08 &m7_09 &m7_10 &m7_11 &m7_12 &m7_13 &m7_14 &m7_15 &m7_16 &m7_17
+            >;
+        };
+    };
+};
