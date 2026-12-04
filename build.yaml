@@ -1,6 +1,6 @@
 include:
   - board: nice_nano_v2
-    shield: logitech_comfort nice_view
+    shield: logitech_comfort nice_view_cats
   - board: nice_nano_v2
     shield: bumper_diag
     artifact-name: bumper-diag
