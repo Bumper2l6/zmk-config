@@ -1,0 +1,9 @@
+if SHIELD_BUMPER_DIAG
+
+config ZMK_KEYBOARD_NAME
+    default "Bumper Diag"
+
+config SPI
+    default y
+
+endif
